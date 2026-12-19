@@ -1,0 +1,43 @@
+{
+  "command": "trend",
+  "skill_version": "1.1.0",
+  "generated_at": "2026-12-19T13:31:33+08:00",
+  "input": "D:\\桌面\\图像处理skill\\publish\\ai4s-mwf-selection\\results\\tables\\top5_rounds.csv",
+  "input_sha256": "af78b90eff2ab86b5650ff2a4762a19f83b55ea12ebc9d082bd3ab8d4b829038",
+  "x_col": "round",
+  "y_col": "mean",
+  "group": {
+    "col": "treatment",
+    "value": "Selection"
+  },
+  "n": 19,
+  "ols": {
+    "slope": 0.42479,
+    "intercept": 67.765571,
+    "r_squared": 0.191795
+  },
+  "bootstrap": {
+    "requested": 5000,
+    "seed": 20261219,
+    "slope_ci95": [
+      -0.071917,
+      0.909072
+    ]
+  },
+  "spearman": {
+    "rho": 0.459649,
+    "p": 0.047708
+  },
+  "pearson": {
+    "r": 0.437944,
+    "p": 0.060743
+  },
+  "theil_sen": {
+    "slope": 0.56595,
+    "intercept": 66.15645,
+    "slope_ci95": [
+      0.057044,
+      0.973667
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "command": "compare",
+  "skill_version": "1.1.0",
+  "generated_at": "2026-12-19T13:31:37+08:00",
+  "observed": {
+    "path": "D:\\桌面\\图像处理skill\\publish\\ai4s-mwf-selection\\results\\stats\\observed_p.csv",
+    "sha256": "0cbd7c949d64f0f433bd852ecf2d5438853a66d4f8f5e002f184c0186552b402",
+    "column": "observed"
+  },
+  "published": {
+    "path": "D:\\桌面\\图像处理skill\\publish\\ai4s-mwf-selection\\results\\stats\\published_p.csv",
+    "sha256": "9bfb776f4d504161c58d004f60b58c5e22d9d23e6e5da5c03b3f0c18aa67b315",
+    "column": "value"
+  },
+  "key": "metric",
+  "bands": {
+    "scale": "absolute difference (observed - published) in the metric's own unit",
+    "close": "|delta| <= 0.01",
+    "partial": "|delta| <= 0.03",
+    "discordant": "|delta| > 0.03"
+  },
+  "n": 8,
+  "summary": {
+    "close": 4,
+    "partial": 1,
+    "discordant": 3,
+    "undefined": 0
+  },
+  "rows": [
+    {
+      "key": "p_wilcox_r0sel_vs_r18sel",
+      "citation": "Arias-Sanchez 2024",
+      "published": 0.012,
+      "reproduced": 0.035579,
+      "delta": 0.0236,
+      "pct_delta": 196.49,
+      "abs_delta": 0.0236,
+      "agreement": "partial"
+    },
+    {
+      "key": "p_wilcox_r18sel_vs_r18rand",
+      "citation": "Arias-Sanchez 2024",
+      "published": 0.033,
+      "reproduced": 0.093693,
+      "delta": 0.0607,
+      "pct_delta": 183.92,
+      "abs_delta": 0.0607,
+      "agreement": "discordant"
+    },
+    {
+      "key": "p_wilcox_r0sel_vs_r18rand",
+      "citation": "Arias-Sanchez 2024",
+      "published": 0.85,
+      "reproduced": 0.401965,
+      "delta": -0.448,
+      "pct_delta": -52.71,
+      "abs_delta": 0.448,
+      "agreement": "discordant"
+    },
+    {
+      "key": "p_ks_extinctions",
+      "citation": "Arias-Sanchez 2024",
+      "published": 0.013,
+      "reproduced": 0.009224,
+      "delta": -0.0038,
+      "pct_delta": -29.05,
+      "abs_delta": 0.0038,
+      "agreement": "close"
+    },
+    {
+      "key": "p_ks_contaminations",
+      "citation": "Arias-Sanchez 2024",
+      "published": 0.8,
+      "reproduced": 0.978078,
+      "delta": 0.1781,
+      "pct_delta": 22.26,
+      "abs_delta": 0.1781,
+      "agreement": "discordant"
+    },
+    {
+      "key": "p_freerider_dropAc",
+      "citation": "Arias-Sanchez 2024",
+      "published": 0.0012,
+      "reproduced": 0.00122,
+      "delta": 0.0,
+      "pct_delta": 1.67,
+      "abs_delta": 0.0,
+      "agreement": "close"
+    },
+    {
+      "key": "p_freerider_dropCt",
+      "citation": "Arias-Sanchez 2024",
+      "published": 0.001,
+      "reproduced": 0.000921,
+      "delta": -0.0001,
+      "pct_delta": -7.9,
+      "abs_delta": 0.0001,
+      "agreement": "close"
+    },
+    {
+      "key": "p_best_vs_piccardi",
+      "citation": "Arias-Sanchez 2024",
+      "published": 0.007,
+      "reproduced": 0.007717,
+      "delta": 0.0007,
+      "pct_delta": 10.24,
+      "abs_delta": 0.0007,
+      "agreement": "close"
+    }
+  ]
+}

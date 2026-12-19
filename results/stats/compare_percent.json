@@ -1,0 +1,241 @@
+{
+  "command": "compare",
+  "skill_version": "1.1.0",
+  "generated_at": "2026-12-19T13:31:37+08:00",
+  "observed": {
+    "path": "D:\\桌面\\图像处理skill\\publish\\ai4s-mwf-selection\\results\\stats\\observed_percent.csv",
+    "sha256": "8aea3929272390b448c7a0e57b33c6e43fcc59159ada6522fb8ba14db48edf7b",
+    "column": "observed"
+  },
+  "published": {
+    "path": "D:\\桌面\\图像处理skill\\publish\\ai4s-mwf-selection\\results\\stats\\published_percent.csv",
+    "sha256": "04dcf94427167ec99cc6dd5f88b367a049782bb344d903f229ba06079a2be990",
+    "column": "value"
+  },
+  "key": "metric",
+  "bands": {
+    "scale": "absolute difference (observed - published) in the metric's own unit",
+    "close": "|delta| <= 0.5",
+    "partial": "|delta| <= 2",
+    "discordant": "|delta| > 2"
+  },
+  "n": 21,
+  "summary": {
+    "close": 18,
+    "partial": 2,
+    "discordant": 1,
+    "undefined": 0
+  },
+  "rows": [
+    {
+      "key": "top5_r0_mean",
+      "citation": "Arias-Sanchez 2024",
+      "published": 62.28,
+      "reproduced": 61.73913,
+      "delta": -0.5409,
+      "pct_delta": -0.87,
+      "abs_delta": 0.5409,
+      "agreement": "partial"
+    },
+    {
+      "key": "top5_r0_sd",
+      "citation": "Arias-Sanchez 2024",
+      "published": 4.92,
+      "reproduced": 5.443205,
+      "delta": 0.5232,
+      "pct_delta": 10.63,
+      "abs_delta": 0.5232,
+      "agreement": "partial"
+    },
+    {
+      "key": "top5_r18_sel_mean",
+      "citation": "Arias-Sanchez 2024",
+      "published": 73.42,
+      "reproduced": 73.417721,
+      "delta": -0.0023,
+      "pct_delta": -0.0,
+      "abs_delta": 0.0023,
+      "agreement": "close"
+    },
+    {
+      "key": "top5_r18_sel_sd",
+      "citation": "Arias-Sanchez 2024",
+      "published": 7.38,
+      "reproduced": 7.380952,
+      "delta": 0.001,
+      "pct_delta": 0.01,
+      "abs_delta": 0.001,
+      "agreement": "close"
+    },
+    {
+      "key": "top5_r18_rand_mean",
+      "citation": "Arias-Sanchez 2024",
+      "published": 63.47,
+      "reproduced": 65.56962,
+      "delta": 2.0996,
+      "pct_delta": 3.31,
+      "abs_delta": 2.0996,
+      "agreement": "discordant"
+    },
+    {
+      "key": "top5_r18_rand_sd",
+      "citation": "Arias-Sanchez 2024",
+      "published": 5.49,
+      "reproduced": 5.094838,
+      "delta": -0.3952,
+      "pct_delta": -7.2,
+      "abs_delta": 0.3952,
+      "agreement": "close"
+    },
+    {
+      "key": "freerider_quad_mean",
+      "citation": "Arias-Sanchez 2024",
+      "published": 30.2,
+      "reproduced": 30.1775,
+      "delta": -0.0225,
+      "pct_delta": -0.07,
+      "abs_delta": 0.0225,
+      "agreement": "close"
+    },
+    {
+      "key": "freerider_quad_sd",
+      "citation": "Arias-Sanchez 2024",
+      "published": 4.5,
+      "reproduced": 4.532216,
+      "delta": 0.0322,
+      "pct_delta": 0.72,
+      "abs_delta": 0.0322,
+      "agreement": "close"
+    },
+    {
+      "key": "freerider_dropAc_mean",
+      "citation": "Arias-Sanchez 2024",
+      "published": 47.3,
+      "reproduced": 47.33725,
+      "delta": 0.0373,
+      "pct_delta": 0.08,
+      "abs_delta": 0.0373,
+      "agreement": "close"
+    },
+    {
+      "key": "freerider_dropAc_sd",
+      "citation": "Arias-Sanchez 2024",
+      "published": 3.5,
+      "reproduced": 3.5503,
+      "delta": 0.0503,
+      "pct_delta": 1.44,
+      "abs_delta": 0.0503,
+      "agreement": "close"
+    },
+    {
+      "key": "freerider_dropCt_mean",
+      "citation": "Arias-Sanchez 2024",
+      "published": 4.7,
+      "reproduced": 4.7337,
+      "delta": 0.0337,
+      "pct_delta": 0.72,
+      "abs_delta": 0.0337,
+      "agreement": "close"
+    },
+    {
+      "key": "freerider_dropCt_sd",
+      "citation": "Arias-Sanchez 2024",
+      "published": 1.2,
+      "reproduced": 1.1834,
+      "delta": -0.0166,
+      "pct_delta": -1.38,
+      "abs_delta": 0.0166,
+      "agreement": "close"
+    },
+    {
+      "key": "mono_Pf",
+      "citation": "Arias-Sanchez 2024",
+      "published": 66.0,
+      "reproduced": 66.2956,
+      "delta": 0.2956,
+      "pct_delta": 0.45,
+      "abs_delta": 0.2956,
+      "agreement": "close"
+    },
+    {
+      "key": "mono_Ct",
+      "citation": "Arias-Sanchez 2024",
+      "published": 58.0,
+      "reproduced": 57.7436,
+      "delta": -0.2564,
+      "pct_delta": -0.44,
+      "abs_delta": 0.2564,
+      "agreement": "close"
+    },
+    {
+      "key": "mono_At1",
+      "citation": "Arias-Sanchez 2024",
+      "published": 50.0,
+      "reproduced": 50.4519,
+      "delta": 0.4519,
+      "pct_delta": 0.9,
+      "abs_delta": 0.4519,
+      "agreement": "close"
+    },
+    {
+      "key": "mono_Af",
+      "citation": "Arias-Sanchez 2024",
+      "published": 2.0,
+      "reproduced": 1.9622,
+      "delta": -0.0378,
+      "pct_delta": -1.89,
+      "abs_delta": 0.0378,
+      "agreement": "close"
+    },
+    {
+      "key": "mono_Ea",
+      "citation": "Arias-Sanchez 2024",
+      "published": 2.0,
+      "reproduced": 2.1012,
+      "delta": 0.1012,
+      "pct_delta": 5.06,
+      "abs_delta": 0.1012,
+      "agreement": "close"
+    },
+    {
+      "key": "mono_At2",
+      "citation": "Arias-Sanchez 2024",
+      "published": 4.0,
+      "reproduced": 3.9634,
+      "delta": -0.0366,
+      "pct_delta": -0.91,
+      "abs_delta": 0.0366,
+      "agreement": "close"
+    },
+    {
+      "key": "best_community_mean",
+      "citation": "Arias-Sanchez 2024",
+      "published": 75.1,
+      "reproduced": 75.135361,
+      "delta": 0.0354,
+      "pct_delta": 0.05,
+      "abs_delta": 0.0354,
+      "agreement": "close"
+    },
+    {
+      "key": "piccardi2019_mean",
+      "citation": "Arias-Sanchez 2024",
+      "published": 44.4,
+      "reproduced": 44.444433,
+      "delta": 0.0444,
+      "pct_delta": 0.1,
+      "abs_delta": 0.0444,
+      "agreement": "close"
+    },
+    {
+      "key": "improvement_pct",
+      "citation": "Arias-Sanchez 2024",
+      "published": 69.0,
+      "reproduced": 69.0546,
+      "delta": 0.0546,
+      "pct_delta": 0.08,
+      "abs_delta": 0.0546,
+      "agreement": "close"
+    }
+  ]
+}

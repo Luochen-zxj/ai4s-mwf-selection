@@ -1,0 +1,5 @@
+metric,value,unit,citation,location,note
+extinctions_total_selection,22,events,Arias-Sanchez 2024 (Zenodo Extincs_contams sheet),Data sheet Extincs_contams / Fig. 2a,Extinction events over 19 rounds - selection
+extinctions_total_random,56,events,Arias-Sanchez 2024 (Zenodo Extincs_contams sheet),Data sheet Extincs_contams / Fig. 2a,Extinction events over 19 rounds - random
+contaminations_total_selection,59,events,Arias-Sanchez 2024 (Zenodo Extincs_contams sheet),Data sheet Extincs_contams,Contamination events over 19 rounds - selection
+contaminations_total_random,40,events,Arias-Sanchez 2024 (Zenodo Extincs_contams sheet),Data sheet Extincs_contams,Contamination events over 19 rounds - random

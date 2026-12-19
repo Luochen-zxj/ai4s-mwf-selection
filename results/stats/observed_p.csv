@@ -1,0 +1,9 @@
+metric,observed
+p_wilcox_r0sel_vs_r18sel,0.035579
+p_wilcox_r18sel_vs_r18rand,0.093693
+p_wilcox_r0sel_vs_r18rand,0.401965
+p_ks_extinctions,0.009224
+p_ks_contaminations,0.978078
+p_freerider_dropAc,0.00122
+p_freerider_dropCt,0.000921
+p_best_vs_piccardi,0.007717

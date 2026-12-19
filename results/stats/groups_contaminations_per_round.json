@@ -1,0 +1,118 @@
+{
+  "command": "groups",
+  "skill_version": "1.1.0",
+  "generated_at": "2026-12-19T13:31:32+08:00",
+  "input": "D:\\桌面\\图像处理skill\\publish\\ai4s-mwf-selection\\results\\tables\\c_cont_events_per_round.csv",
+  "input_sha256": "4139aee5dd08331441dafa5fc6a7c435db1d23a14b33cc6a735fb8020d31deef",
+  "group_col": "group",
+  "value_col": "value",
+  "a_label": "Selection",
+  "b_label": "Random",
+  "n_a": 19,
+  "n_b": 19,
+  "a": {
+    "n": 19,
+    "mean": 3.052632,
+    "sd": 3.37431,
+    "sd_pop": 3.284312,
+    "median": 1.0,
+    "min": 0.0,
+    "max": 11.0,
+    "values": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      10.0,
+      11.0
+    ]
+  },
+  "b": {
+    "n": 19,
+    "mean": 2.210526,
+    "sd": 1.843274,
+    "sd_pop": 1.794112,
+    "median": 2.0,
+    "min": 0.0,
+    "max": 6.0,
+    "values": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      3.0,
+      3.0,
+      3.0,
+      4.0,
+      4.0,
+      4.0,
+      5.0,
+      6.0
+    ]
+  },
+  "diff_mean_a_minus_b": 0.842105,
+  "diff_median_a_minus_b": -1.0,
+  "direction": "a_higher",
+  "bootstrap": {
+    "requested": 5000,
+    "seed": 20261219,
+    "diff_mean_ci95": [
+      -0.789474,
+      2.578947
+    ],
+    "diff_median_ci95": [
+      -2.0,
+      3.0
+    ],
+    "p_two_sided_sign": 0.3504
+  },
+  "tests": {
+    "welch_t": {
+      "t": 0.954669,
+      "df": 27.8643,
+      "p": 0.347955
+    },
+    "student_t": {
+      "t": 0.954669,
+      "df": 36,
+      "p": 0.346112
+    },
+    "mann_whitney": {
+      "U_a": 191.5,
+      "p_asymptotic": 0.755853,
+      "note": "two-sided, normal approximation with continuity and tie correction",
+      "prob_superiority": 0.530471,
+      "p_exact": null
+    },
+    "ks_2samp": {
+      "D": 0.157895,
+      "p": 0.978078
+    }
+  },
+  "effect_size": {
+    "cohen_d": 0.309735,
+    "hedges_g": 0.303237,
+    "band": "small",
+    "pooled_sd": 2.718789
+  }
+}

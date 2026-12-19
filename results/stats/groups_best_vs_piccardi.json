@@ -1,0 +1,101 @@
+{
+  "command": "groups",
+  "skill_version": "1.1.0",
+  "generated_at": "2026-12-19T13:31:33+08:00",
+  "input": "D:\\桌面\\图像处理skill\\publish\\ai4s-mwf-selection\\results\\tables\\c_best_vs_piccardi.csv",
+  "input_sha256": "144759ac53dbf5b2a05d3a8b90f2ce272104967ac31280448315838855fda07a",
+  "group_col": "group",
+  "value_col": "value",
+  "a_label": "best_community",
+  "b_label": "piccardi2019",
+  "n_a": 18,
+  "n_b": 3,
+  "a": {
+    "n": 18,
+    "mean": 75.135361,
+    "sd": 9.049525,
+    "sd_pop": 8.794558,
+    "median": 79.1772,
+    "min": 53.169,
+    "max": 82.7493,
+    "values": [
+      53.169,
+      53.75,
+      65.2893,
+      69.6203,
+      74.1935,
+      74.6835,
+      77.2152,
+      79.0807,
+      79.1553,
+      79.1991,
+      79.7468,
+      80.3077,
+      80.3547,
+      80.3681,
+      80.4042,
+      81.4891,
+      81.6607,
+      82.7493
+    ]
+  },
+  "b": {
+    "n": 3,
+    "mean": 44.444433,
+    "sd": 1.539562,
+    "sd_pop": 1.257047,
+    "median": 45.3333,
+    "min": 42.6667,
+    "max": 45.3333,
+    "values": [
+      42.6667,
+      45.3333,
+      45.3333
+    ]
+  },
+  "diff_mean_a_minus_b": 30.690928,
+  "diff_median_a_minus_b": 33.8439,
+  "direction": "a_higher",
+  "bootstrap": {
+    "requested": 5000,
+    "seed": 20261219,
+    "diff_mean_ci95": [
+      26.231902,
+      34.634244
+    ],
+    "diff_median_ci95": [
+      29.3502,
+      37.641
+    ],
+    "p_two_sided_sign": 0.0
+  },
+  "tests": {
+    "welch_t": {
+      "t": 13.28158,
+      "df": 18.6392,
+      "p": 0.0
+    },
+    "student_t": {
+      "t": 5.739653,
+      "df": 19,
+      "p": 1.6e-05
+    },
+    "mann_whitney": {
+      "U_a": 54.0,
+      "p_asymptotic": 0.007717,
+      "note": "two-sided, normal approximation with continuity and tie correction",
+      "prob_superiority": 1.0,
+      "p_exact": null
+    },
+    "ks_2samp": {
+      "D": 1.0,
+      "p": 0.001504
+    }
+  },
+  "effect_size": {
+    "cohen_d": 3.579303,
+    "hedges_g": 3.436131,
+    "band": "large",
+    "pooled_sd": 8.574555
+  }
+}

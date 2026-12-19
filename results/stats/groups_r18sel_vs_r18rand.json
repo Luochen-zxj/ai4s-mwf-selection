@@ -1,0 +1,90 @@
+{
+  "command": "groups",
+  "skill_version": "1.1.0",
+  "generated_at": "2026-12-19T13:31:31+08:00",
+  "input": "D:\\桌面\\图像处理skill\\publish\\ai4s-mwf-selection\\results\\tables\\c_r18sel_vs_r18rand.csv",
+  "input_sha256": "d3193fb098c1bb94e1150d4f689bcb6322964b3d9a9f03c5fc4d174ae8c31081",
+  "group_col": "group",
+  "value_col": "value",
+  "a_label": "round18_selection",
+  "b_label": "round18_random",
+  "n_a": 5,
+  "n_b": 5,
+  "a": {
+    "n": 5,
+    "mean": 73.417721,
+    "sd": 7.380952,
+    "sd_pop": 6.601724,
+    "median": 74.683544,
+    "min": 60.759494,
+    "max": 79.746835,
+    "values": [
+      60.759494,
+      74.683544,
+      74.683544,
+      77.21519,
+      79.746835
+    ]
+  },
+  "b": {
+    "n": 5,
+    "mean": 65.56962,
+    "sd": 5.094838,
+    "sd_pop": 4.556962,
+    "median": 65.822785,
+    "min": 58.227848,
+    "max": 70.886076,
+    "values": [
+      58.227848,
+      63.291139,
+      65.822785,
+      69.620253,
+      70.886076
+    ]
+  },
+  "diff_mean_a_minus_b": 7.848101,
+  "diff_median_a_minus_b": 8.860759,
+  "direction": "a_higher",
+  "bootstrap": {
+    "requested": 5000,
+    "seed": 20261219,
+    "diff_mean_ci95": [
+      0.253165,
+      14.43038
+    ],
+    "diff_median_ci95": [
+      -5.063291,
+      16.455696
+    ],
+    "p_two_sided_sign": 0.0404
+  },
+  "tests": {
+    "welch_t": {
+      "t": 1.956703,
+      "df": 7.1065,
+      "p": 0.090643
+    },
+    "student_t": {
+      "t": 1.956703,
+      "df": 8,
+      "p": 0.086096
+    },
+    "mann_whitney": {
+      "U_a": 21.0,
+      "p_asymptotic": 0.093693,
+      "note": "two-sided, normal approximation with continuity and tie correction",
+      "prob_superiority": 0.84,
+      "p_exact": null
+    },
+    "ks_2samp": {
+      "D": 0.8,
+      "p": 0.079365
+    }
+  },
+  "effect_size": {
+    "cohen_d": 1.237527,
+    "hedges_g": 1.117767,
+    "band": "large",
+    "pooled_sd": 6.341759
+  }
+}

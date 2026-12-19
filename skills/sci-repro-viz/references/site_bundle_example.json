@@ -1,0 +1,39 @@
+{
+  "title": "Example Report: Reproducing a Published Z'-factor",
+  "kicker": "AI4S WORKFLOW · PAPER REPRODUCTION",
+  "subtitle": "Minimal valid bundle showing every supported site.json field. Replace the text and assets with your own study.",
+  "meta": [
+    {"label": "Dataset", "value": "Example-001"},
+    {"label": "Runtime", "value": "Python 3.13"},
+    {"label": "Date", "value": "2026-01-01"}
+  ],
+  "abstract": [
+    "This is the first abstract paragraph rendered inside the overview card.",
+    "A second paragraph can state the main finding, uncertainty, and scope in plain language."
+  ],
+  "kpis": [
+    {"label": "Primary metric", "value": "0.91", "sub": "published 0.91 · Δ 0.00", "tone": "good"},
+    {"label": "Wells analysed", "value": "96", "sub": "8 controls + 40 dose wells", "tone": "neutral"}
+  ],
+  "sections": [
+    {
+      "id": "results",
+      "nav": "结果",
+      "title": "Main result",
+      "lead": "What was measured and how it compares with the published value.",
+      "html": "<figure class=\"fig-card\"><div class=\"fig-head\"><span class=\"fig-title\">Figure 1. Example figure</span><span class=\"fig-tag\">SVG</span></div><img src=\"assets/example.svg\" alt=\"Example figure\"><figcaption>Replace with your chart. n is stated in the caption.</figcaption></figure><div class=\"callout\"><div class=\"c-title\">Takeaway</div>Short interpretation of the result.</div>"
+    }
+  ],
+  "downloads": [
+    {"label": "well_level.csv", "href": "data/well_level.csv", "desc": "Per-well readout and metadata used in the figures."}
+  ],
+  "deviations": [
+    {"item": "Runtime", "detail": "Example deviation entry; remove this block if there are none."}
+  ],
+  "provenance": [
+    {"label": "Input SHA-256", "value": "0000000000000000000000000000000000000000000000000000000000000000"},
+    {"label": "Command", "value": "python scripts/sci_repro.py zprime --input data/well_level.csv ..."}
+  ],
+  "footnote": "<strong>Data:</strong> Example-001 (CC BY 3.0). <strong>Analysis:</strong> sci-repro-viz.",
+  "generated": "2026-01-01T00:00:00+08:00"
+}

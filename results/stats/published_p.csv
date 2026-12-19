@@ -1,0 +1,9 @@
+metric,value,unit,citation,location,note
+p_wilcox_r0sel_vs_r18sel,0.012,p,Arias-Sanchez 2024,Results (Fig. 1b),Wilcoxon rank-sum with continuity correction
+p_wilcox_r18sel_vs_r18rand,0.033,p,Arias-Sanchez 2024,Results (Fig. 1b),Wilcoxon rank-sum with continuity correction
+p_wilcox_r0sel_vs_r18rand,0.85,p,Arias-Sanchez 2024,Results (Fig. 1b),Wilcoxon rank-sum with continuity correction
+p_ks_extinctions,0.013,p,Arias-Sanchez 2024,Results (Fig. 2a),Kolmogorov-Smirnov test per-round extinctions
+p_ks_contaminations,0.8,p,Arias-Sanchez 2024,Results (Fig. 2a),Kolmogorov-Smirnov test per-round contaminations
+p_freerider_dropAc,0.0012,p,Arias-Sanchez 2024,Results (Fig. 3c),t-test Ct+Af+Ac+Ea vs Ct+Af+Ea
+p_freerider_dropCt,0.001,p,Arias-Sanchez 2024,Results (Fig. 3c),Published as p < 0.001; upper bound entered
+p_best_vs_piccardi,0.007,p,Arias-Sanchez 2024,Results - Fig. S6,Wilcoxon rank-sum best community vs previous community

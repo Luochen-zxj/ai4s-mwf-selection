@@ -1,0 +1,22 @@
+metric,value,unit,citation,location,note
+top5_r0_mean,62.28,%,Arias-Sanchez 2024,Results - Degradation efficiency increased over 18 rounds (Fig. 1b),Round 0 top-5 initial communities mean degradation score
+top5_r0_sd,4.92,%,Arias-Sanchez 2024,Results (Fig. 1b),SD of the 5 initial top communities
+top5_r18_sel_mean,73.42,%,Arias-Sanchez 2024,Results (Fig. 1b),Round 18 selection top-5 mean
+top5_r18_sel_sd,7.38,%,Arias-Sanchez 2024,Results (Fig. 1b),SD of the 5 best round-18 selection communities
+top5_r18_rand_mean,63.47,%,Arias-Sanchez 2024,Results (Fig. 1b),Round 18 random top-5 mean
+top5_r18_rand_sd,5.49,%,Arias-Sanchez 2024,Results (Fig. 1b),SD of the 5 best round-18 random communities
+freerider_quad_mean,30.2,%,Arias-Sanchez 2024,Results - Free-rider experiment (Fig. 3c),Ct+Af+Ac+Ea mean degradation
+freerider_quad_sd,4.5,%,Arias-Sanchez 2024,Results (Fig. 3c),Ct+Af+Ac+Ea SD
+freerider_dropAc_mean,47.3,%,Arias-Sanchez 2024,Results (Fig. 3c),Ct+Af+Ea after removing Ac - mean
+freerider_dropAc_sd,3.5,%,Arias-Sanchez 2024,Results (Fig. 3c),Ct+Af+Ea SD
+freerider_dropCt_mean,4.7,%,Arias-Sanchez 2024,Results (Fig. 3c),Af+Ac+Ea after removing Ct - mean
+freerider_dropCt_sd,1.2,%,Arias-Sanchez 2024,Results (Fig. 3c),Af+Ac+Ea SD
+mono_Pf,66,%,Arias-Sanchez 2024,Results - single isolate degradation (Fig. 3b),P. fulva mono-culture mean degradation
+mono_Ct,58,%,Arias-Sanchez 2024,Results (Fig. 3b),C. testosteroni mono-culture mean degradation
+mono_At1,50,%,Arias-Sanchez 2024,Results (Fig. 3b),A. tumefaciens MWF001 mono-culture mean degradation
+mono_Af,2,%,Arias-Sanchez 2024,Results (Fig. 3b),A. faecalis mono-culture mean degradation
+mono_Ea,2,%,Arias-Sanchez 2024,Results (Fig. 3b),E. avium mono-culture mean degradation
+mono_At2,4,%,Arias-Sanchez 2024,Results (Fig. 3b),A. tumefaciens C58 mono-culture mean degradation
+best_community_mean,75.1,%,Arias-Sanchez 2024,Discussion/Results (Fig. 1),Best 4-species community (At1+Ct+Af+Ac) mean degradation
+piccardi2019_mean,44.4,%,Arias-Sanchez 2024,Introduction/Results (ref 32),Previous single 4-species community mean degradation
+improvement_pct,69,%,Arias-Sanchez 2024,Results - Fig. S6,Reported improvement of best community over previous community

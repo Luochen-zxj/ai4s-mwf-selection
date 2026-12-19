@@ -1,0 +1,71 @@
+{
+  "command": "compare",
+  "skill_version": "1.1.0",
+  "generated_at": "2026-12-19T13:31:37+08:00",
+  "observed": {
+    "path": "D:\\桌面\\图像处理skill\\publish\\ai4s-mwf-selection\\results\\stats\\observed_counts.csv",
+    "sha256": "faef3f5f72be05cc7566d7edaeaa42b41e7c0e214f29794cb9ecfbb7791e7cef",
+    "column": "observed"
+  },
+  "published": {
+    "path": "D:\\桌面\\图像处理skill\\publish\\ai4s-mwf-selection\\results\\stats\\published_counts.csv",
+    "sha256": "1c5177483d1b6c5a3db85940358cfb29b11e4052bee5fc054ecf4ecab6832a7d",
+    "column": "value"
+  },
+  "key": "metric",
+  "bands": {
+    "scale": "absolute difference (observed - published) in the metric's own unit",
+    "close": "|delta| <= 0",
+    "partial": "|delta| <= 2",
+    "discordant": "|delta| > 2"
+  },
+  "n": 4,
+  "summary": {
+    "close": 2,
+    "partial": 2,
+    "discordant": 0,
+    "undefined": 0
+  },
+  "rows": [
+    {
+      "key": "extinctions_total_selection",
+      "citation": "Arias-Sanchez 2024 (Zenodo Extincs_contams sheet)",
+      "published": 22.0,
+      "reproduced": 22.0,
+      "delta": 0.0,
+      "pct_delta": 0.0,
+      "abs_delta": 0.0,
+      "agreement": "close"
+    },
+    {
+      "key": "extinctions_total_random",
+      "citation": "Arias-Sanchez 2024 (Zenodo Extincs_contams sheet)",
+      "published": 56.0,
+      "reproduced": 56.0,
+      "delta": 0.0,
+      "pct_delta": 0.0,
+      "abs_delta": 0.0,
+      "agreement": "close"
+    },
+    {
+      "key": "contaminations_total_selection",
+      "citation": "Arias-Sanchez 2024 (Zenodo Extincs_contams sheet)",
+      "published": 59.0,
+      "reproduced": 58.0,
+      "delta": -1.0,
+      "pct_delta": -1.69,
+      "abs_delta": 1.0,
+      "agreement": "partial"
+    },
+    {
+      "key": "contaminations_total_random",
+      "citation": "Arias-Sanchez 2024 (Zenodo Extincs_contams sheet)",
+      "published": 40.0,
+      "reproduced": 42.0,
+      "delta": 2.0,
+      "pct_delta": 5.0,
+      "abs_delta": 2.0,
+      "agreement": "partial"
+    }
+  ]
+}

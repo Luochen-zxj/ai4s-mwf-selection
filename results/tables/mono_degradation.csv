@@ -1,0 +1,32 @@
+species_code,species,species_full,treatment,n,mean,sd
+1,At1,Agrobacterium tumefaciens MWF001,Ancestral,8,50.4519,3.0429
+1,At1,Agrobacterium tumefaciens MWF001,Random,8,52.2597,2.0697
+1,At1,Agrobacterium tumefaciens MWF001,Selected,8,55.5501,3.5872
+101,Af,Alcaligenes faecalis,Ancestral,12,1.9622,3.228
+101,Af,Alcaligenes faecalis,Random,12,3.0365,4.7777
+101,Af,Alcaligenes faecalis,Selected,12,5.0991,2.2619
+103,Ac,Aeromonas caviae,Ancestral,8,11.188,4.4229
+103,Ac,Aeromonas caviae,Random,8,12.7053,4.3903
+103,Ac,Aeromonas caviae,Selected,8,16.1299,4.5974
+108,Ea,Enterococcus avium,Ancestral,8,2.1012,4.4207
+108,Ea,Enterococcus avium,Random,8,6.531,1.3532
+108,Ea,Enterococcus avium,Selected,8,4.5235,2.4097
+109,Kp,Klebsiella pneumoniae,Ancestral,8,30.1877,17.3514
+109,Kp,Klebsiella pneumoniae,Random,8,49.4565,9.3783
+109,Kp,Klebsiella pneumoniae,Selected,8,28.2609,7.9418
+114,Pf,Pseudomonas fulva,Ancestral,4,66.2956,1.5283
+114,Pf,Pseudomonas fulva,Random,0,nan,
+114,Pf,Pseudomonas fulva,Selected,0,nan,
+119,Pr,Providencia rettgeri,Ancestral,4,7.9268,1.2195
+119,Pr,Providencia rettgeri,Random,0,nan,
+119,Pr,Providencia rettgeri,Selected,0,nan,
+122,At2,Agrobacterium tumefaciens C58,Ancestral,4,3.9634,0.6098
+1w,Sw,Staphylococcus warneri,Ancestral,4,7.6419,0.7563
+1w,Sw,Staphylococcus warneri,Random,4,5.0219,1.6913
+1w,Sw,Staphylococcus warneri,Selected,4,17.4672,25.3801
+2,Ct,Comamonas testosteroni,Ancestral,8,57.7436,1.109
+2,Ct,Comamonas testosteroni,Random,8,57.9097,4.5211
+2,Ct,Comamonas testosteroni,Selected,8,53.0049,4.1003
+3,Ml,Microbacterium liquefaciens,Ancestral,4,7.5099,0.9682
+3,Ml,Microbacterium liquefaciens,Random,4,7.2134,1.4921
+3,Ml,Microbacterium liquefaciens,Selected,4,10.7707,2.0251

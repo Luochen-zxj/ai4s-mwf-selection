@@ -1,0 +1,88 @@
+{
+  "command": "groups",
+  "skill_version": "1.1.0",
+  "generated_at": "2026-12-19T13:31:32+08:00",
+  "input": "D:\\桌面\\图像处理skill\\publish\\ai4s-mwf-selection\\results\\tables\\c_freerider_dropCt.csv",
+  "input_sha256": "b2e17b939631e0dc76e860e0d27ec3fcc27b92445b3c46b7bd355f1351cb433a",
+  "group_col": "group",
+  "value_col": "value",
+  "a_label": "Af+Ac+Ea",
+  "b_label": "Ct+Af+Ac+Ea",
+  "n_a": 4,
+  "n_b": 4,
+  "a": {
+    "n": 4,
+    "mean": 4.7337,
+    "sd": 1.1834,
+    "sd_pop": 1.024854,
+    "median": 5.3254,
+    "min": 2.9586,
+    "max": 5.3254,
+    "values": [
+      2.9586,
+      5.3254,
+      5.3254,
+      5.3254
+    ]
+  },
+  "b": {
+    "n": 4,
+    "mean": 30.1775,
+    "sd": 4.532216,
+    "sd_pop": 3.925014,
+    "median": 28.99405,
+    "min": 26.6272,
+    "max": 36.0947,
+    "values": [
+      26.6272,
+      26.6272,
+      31.3609,
+      36.0947
+    ]
+  },
+  "diff_mean_a_minus_b": -25.4438,
+  "diff_median_a_minus_b": -23.66865,
+  "direction": "b_higher",
+  "bootstrap": {
+    "requested": 5000,
+    "seed": 20261219,
+    "diff_mean_ci95": [
+      -29.585825,
+      -21.8935
+    ],
+    "diff_median_ci95": [
+      -30.7693,
+      -21.3018
+    ],
+    "p_two_sided_sign": 0.0
+  },
+  "tests": {
+    "welch_t": {
+      "t": -10.863746,
+      "df": 3.4072,
+      "p": 0.000921
+    },
+    "student_t": {
+      "t": -10.863746,
+      "df": 6,
+      "p": 3.6e-05
+    },
+    "mann_whitney": {
+      "U_a": 0.0,
+      "p_asymptotic": 0.02558,
+      "note": "two-sided, normal approximation with continuity and tie correction",
+      "prob_superiority": 0.0,
+      "p_exact": null
+    },
+    "ks_2samp": {
+      "D": 1.0,
+      "p": 0.028571
+    }
+  },
+  "effect_size": {
+    "cohen_d": -7.681829,
+    "hedges_g": -6.679851,
+    "band": "large",
+    "pooled_sd": 3.312206
+  }
+}
