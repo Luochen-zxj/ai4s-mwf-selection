@@ -7,7 +7,8 @@
 **Nature Communications 15, 7836**（DOI [10.1038/s41467-024-52190-z](https://doi.org/10.1038/s41467-024-52190-z)，CC BY 4.0）的核心定量结果，
 并把全部统计量、图表、偏差记录与数据下载发布为静态报告站点。
 
-- **在线报告（GitHub Pages）**：https://`<USERNAME>`.github.io/ai4s-mwf-selection/
+- **仓库**：https://github.com/Luochen-zxj/ai4s-mwf-selection
+- **在线报告（GitHub Pages）**：https://luochen-zxj.github.io/ai4s-mwf-selection/
 - 论文：Arias-Sánchez et al. (2024) *Nat. Commun.* **15**:7836（开放获取）
 - 数据：Zenodo [10.5281/zenodo.12784769](https://doi.org/10.5281/zenodo.12784769)（v1，4 个 Excel 工作簿，CC BY 4.0）
 - 作者代码：Zenodo [10.5281/zenodo.12785807](https://doi.org/10.5281/zenodo.12785807)（仅含实验自动化脚本，无作图脚本）
